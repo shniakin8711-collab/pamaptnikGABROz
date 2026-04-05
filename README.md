@@ -1,0 +1,2 @@
+# pamaptnikGABROz
+my project
